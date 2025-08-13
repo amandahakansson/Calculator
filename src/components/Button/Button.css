@@ -1,0 +1,46 @@
+button {
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #555;
+    color: white;
+    transition: background-color 0.2s;
+  }
+  
+  button:hover {
+    background-color: #777;
+  }
+  
+  .operator {
+    background-color: #f57c00;
+  }
+  
+  .operator:hover {
+    background-color: #ff9800;
+  }
+  
+  .equals {
+    background-color: #388e3c;
+  }
+  
+  .equals:hover {
+    background-color: #4caf50;
+  }
+  
+  .function {
+    background-color: #c62828;
+  }
+  
+  .function:hover {
+    background-color: #e53935;
+  }
+  
+  .backspace {
+    background-color: gray;
+  }
+  
+  .backspace:hover {
+    background-color: darkgray;
+  }
+  

@@ -1,0 +1,13 @@
+.button-panel {
+    display: grid;
+    grid-template-areas:
+      "seven eight nine plus"
+      "four five six minus"
+      "one two three times"
+      "zero dot back divide"
+      "clear equals equals equals";
+    grid-template-columns: repeat(4, 4rem);
+    grid-template-rows: repeat(5, 4rem);
+    gap: 0.5rem;
+  }
+  
